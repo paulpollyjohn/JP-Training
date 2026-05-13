@@ -11,7 +11,7 @@ provider "cloudflare" {
   api_token = "XKLo5Vxz5SA8OGfwAsMH4FvS8O8lBy1eacVGrcFt"
 }
 
-variable.zone_id {
+variable "zone_id" {
   default = "a6ffd438b97c04648c6b547bcf1b4d88"
 }
 
